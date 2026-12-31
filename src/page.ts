@@ -10,7 +10,7 @@ const file = (key: string) => `/_saturday/files/${key}`
 const navLinks = nav.map((l) => `<a href="${esc(l.href)}">${esc(l.name)}</a>`).join('')
 
 const header = `
-<a class="banner" href="${links.patreon}" data-in="down" style="--delay:.8s">
+<a class="banner" href="${links.patreon}">
   <span>Support us directly on Patreon</span>${icon('patreon', 'small')}
 </a>
 <nav data-in="fade" aria-label="Main">

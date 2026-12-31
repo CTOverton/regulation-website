@@ -80,13 +80,17 @@ section { width: 100%; }
 footer { display: grid; gap: 1rem; margin-top: 6rem; padding: 2rem max(2rem, env(safe-area-inset-right)) calc(2rem + env(safe-area-inset-bottom)); background: #262626; text-align: center; font-size: .875rem; line-height: 1.25rem; }
 .edit { display: inline-flex; align-items: center; gap: .5rem; }
 
+/* The banner starts above the screen, where the observer below can't see it, so it comes in by itself. */
+@keyframes drop { from { opacity: 0; transform: translateY(-75px); } }
+.banner { animation: drop .5s ease-out .8s backwards; }
+
 /* Things slide or fade in as they're scrolled to. Without JavaScript they're just there. */
 .js [data-in] { opacity: 0; transition: opacity .5s ease-out, transform .5s ease-out; transition-delay: var(--delay, 0s); }
 .js [data-in=up] { transform: translateY(75px); }
-.js [data-in=down] { transform: translateY(-75px); }
 .js [data-in].seen { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
+  .banner { animation: none; }
   .js [data-in] { opacity: 1; transform: none; transition: none; }
 }
 
