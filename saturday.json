@@ -1,0 +1,22 @@
+{
+  "name": "Regulation",
+  "icon": "🎙️",
+  "accent": "#171717",
+  "description": "Community-made fan site for the Regulation Podcast: where to listen, watch and support the show, and what comes out on which day.",
+  "secrets": [],
+  "tools": {},
+  "actions": {
+    "get_schedule": {
+      "description": "What the Regulation Podcast puts out on each day of the week, with the tier or type of each item",
+      "method": "GET",
+      "path": "/api/schedule",
+      "access": "public"
+    },
+    "get_links": {
+      "description": "What the show is about, its podcasts, let's plays and streams, and links to its Patreon, shop, Spotify, YouTube, Twitch and socials",
+      "method": "GET",
+      "path": "/api/about",
+      "access": "public"
+    }
+  }
+}
